@@ -30,32 +30,32 @@ dart run latihan_dart.dart
 
 ## Widget Tree
 
-```text
-runApp
-└── ProjectPertamaApp (StatelessWidget)
-    └── MaterialApp
-        └── HalamanProfil (StatefulWidget)
-            └── _HalamanProfilState
-                └── Scaffold
-                    ├── AppBar
-                    │   ├── Text("Profil Mahasiswa")
-                    │   └── IconButton
-                    │       └── Icon(Icons.refresh)
-                    ├── Drawer
-                    │   └── ListView
-                    │       ├── DrawerHeader
-                    │       ├── ListTile (Profil Mahasiswa)
-                    │       └── ListTile (Tentang Aplikasi)
-                    ├── body: Center
-                    │   └── Padding
-                    │       └── Card
-                    │           └── Padding
-                    │               └── Column
-                    │                   ├── CircleAvatar
-                    │                   ├── Text("Amaliaandry Syifa")
-                    │                   ├── Text("NIM: 241080200155 | Teknik Informatika")
-                    │                   └── Container
-                    │                       └── Text("Jumlah Apresiasi")
-                    └── FloatingActionButton
-                        └── Icon(Icons.thumb_up)
+```mermaid
+flowchart TD
+    A[runApp] --> B[ProjectPertamaApp - StatelessWidget]
+    B --> C[MaterialApp]
+    C --> D[HalamanProfil - StatefulWidget]
+    D --> E[_HalamanProfilState]
+    E --> F[Scaffold]
+    F --> G[AppBar]
+    G --> G1[Text - Profil Mahasiswa]
+    G --> G2[IconButton - Reset]
+    G2 --> G3[Icon - refresh]
+    F --> H[Drawer]
+    H --> H1[DrawerHeader]
+    H --> H2[ListTile - Profil Mahasiswa]
+    H --> H3[ListTile - Tentang Aplikasi]
+    F --> I[Center - body]
+    I --> J[Padding]
+    J --> K[Card]
+    K --> L[Padding]
+    L --> M[Column]
+    M --> M1[CircleAvatar]
+    M1 --> M2[Icon - person]
+    M --> M3[Text - Amaliaandry Syifa]
+    M --> M4[Text - NIM 241080200155, Teknik Informatika]
+    M --> M5[Container]
+    M5 --> M6[Text - Jumlah Apresiasi]
+    F --> N[FloatingActionButton]
+    N --> N1[Icon - thumb_up]
 ```
