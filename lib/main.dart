@@ -18,7 +18,7 @@ class ProjectPertamaApp extends StatelessWidget {
       title: 'Project Pertama - Profil Mahasiswa',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFFB9F2FE)),
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFFFFF3B0)),
         useMaterial3: true,
       ),
       home: const HalamanProfil(),

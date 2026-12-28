@@ -7,7 +7,7 @@ Aplikasi profil mahasiswa Flutter untuk Pertemuan 1-2.
 - Nama: Amaliaandry Syifa
 - NIM: 241080200155
 - Prodi: Teknik Informatika
-- Warna tema: `#B9F2FE`
+- Warna tema: soft yellow (`#FFF3B0`)
 
 ## Menjalankan aplikasi
 
