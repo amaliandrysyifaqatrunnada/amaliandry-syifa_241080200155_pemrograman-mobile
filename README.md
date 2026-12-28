@@ -28,6 +28,10 @@ dart run latihan_dart.dart
 1. Tekan tombol jempol di FloatingActionButton untuk menambah jumlah apresiasi.
 2. Tekan tombol refresh di AppBar untuk mengembalikan jumlah apresiasi menjadi 0.
 
+## Screenshot aplikasi
+
+![Screenshot profil mahasiswa](screenshots/profil-mahasiswa.png)
+
 ## Widget Tree
 
 ```mermaid
